@@ -2,7 +2,7 @@
 # Name: Alina E. Viray
 # Section: IV-BSIT-C
 # Activity: P8 - Inheritance and Polymorphism
-# Date: November 20, 2026
+# Date: December 2, 2026
 
 
 # Parent class with common information

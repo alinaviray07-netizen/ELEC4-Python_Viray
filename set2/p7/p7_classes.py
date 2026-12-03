@@ -2,7 +2,7 @@
 # Name: Alina E. Viray
 # Section: IV-BSIT-C
 # Activity: P7 - Student Management System with Classes
-# Date: November 20, 2026
+# Date: December 2, 2026
 
 
 # Class for student information

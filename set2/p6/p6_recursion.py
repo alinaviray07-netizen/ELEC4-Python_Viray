@@ -2,7 +2,7 @@
 # Name: Alina E. Viray
 # Section: IV-BSIT-C
 # Activity: P6 - Recursion Toolkit
-# Date: November 20, 2026
+# Date: December 1, 2026
 
 
 # Base case: n is 0 or 1.
